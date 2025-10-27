@@ -1,0 +1,164 @@
+
+.navbar {
+  animation: slideInTop 1s ease-out;
+}
+
+@keyframes slideInTop {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ======================
+   Topbar
+====================== */
+.topbar {
+  background: #4b2e05;
+  color: #fff8e1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 5%;
+  font-size: 0.9rem;
+  font-family: "Roboto", sans-serif;
+}
+
+.topbar-left span,
+.topbar-right span {
+  margin-right: 1.2rem;
+}
+
+.topbar span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* ======================
+   Navbar
+====================== */
+.navbar {
+  background: linear-gradient(to right, #b87333, #4b2e05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.2rem 8%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #fff8e1;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  margin: 0;
+}
+
+.nav-links li {
+  margin: 0 1rem;
+}
+
+.nav-links a {
+  color: #fff8e1;
+  text-decoration: none;
+  font-size: 1.05rem;
+  font-family: "Roboto", sans-serif;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ffdead;
+  transform: translateY(-2px);
+}
+
+.book-btn {
+  background-color: #ff7f50;
+  color: #fff8e1;
+  border: none;
+  padding: 0.7rem 1.6rem;
+  border-radius: 25px;
+  font-family: "Roboto", sans-serif;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.book-btn:hover {
+  background-color: #ffa07a;
+  transform: translateY(-3px);
+}
+
+/* ======================
+   Responsive
+====================== */
+@media (max-width: 992px) {
+  .topbar {
+    flex-direction: column;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+
+  .topbar-left, .topbar-right {
+    margin: 0.3rem 0;
+  }
+
+  .navbar {
+    flex-direction: column;
+    padding: 1rem 5%;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 0.8rem;
+  }
+
+  .nav-links li {
+    margin: 0.5rem;
+  }
+
+  .book-btn {
+    margin-top: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .nav-links a {
+    font-size: 0.95rem;
+  }
+
+  .book-btn {
+    font-size: 0.9rem;
+    padding: 0.6rem 1.3rem;
+  }
+}
+.navbar {
+  animation: slideDown 0.8s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

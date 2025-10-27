@@ -1,0 +1,22 @@
+/* Footer Section */
+.footer {
+    padding: 3rem 10%;
+    background: #8b4513;
+    color: #fff8e1;
+    text-align: center;
+    font-family: 'Roboto', sans-serif;
+}
+
+.footer p {
+    margin: 0.5rem 0;
+}
+
+.footer a {
+    color: #ffebcd;
+    text-decoration: none;
+    margin: 0 0.5rem;
+}
+
+.footer a:hover {
+    color: #fff;
+}

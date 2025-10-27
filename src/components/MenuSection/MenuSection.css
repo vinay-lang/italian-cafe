@@ -1,0 +1,191 @@
+.menu-section {
+  padding: 5rem 10%;
+  background: url('https://images.unsplash.com/photo-1504674900247-0877df9cc836') center/cover no-repeat;
+  font-family: 'Roboto', sans-serif;
+  text-align: center;
+  color: #fff8e1;
+  position: relative;
+  overflow: hidden;
+}
+
+.menu-section::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.menu-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  color: #ffdab9;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+  animation: fadeInDown 1.2s ease;
+}
+
+.explore-btn {
+  padding: 1rem 2rem;
+  background: #ff7f50;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  z-index: 2;
+  position: relative;
+}
+
+.explore-btn:hover {
+  background: #ffa07a;
+  transform: scale(1.1);
+}
+
+.menu-items {
+  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  position: relative;
+  z-index: 1;
+  animation: fadeInUp 1s ease;
+}
+
+.menu-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  width: 250px;
+  overflow: hidden;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  transition: transform 0.4s ease;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.menu-card h3 {
+  margin: 1rem 0 0.5rem;
+  color: #fff8e1;
+  font-size: 1.3rem;
+}
+
+.menu-card p {
+  margin-bottom: 1rem;
+  color: #ffe4c4;
+  font-weight: bold;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.scan-btn {
+  margin-top: 1rem;
+  background: transparent;
+  border: 2px solid #ffdab9;
+  color: #ffdab9;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.scan-btn:hover {
+  background: #ffdab9;
+  color: #8b4513;
+}
+/* QR Modal */
+.qr-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  animation: fadeIn 0.5s ease;
+}
+
+.qr-content {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  position: relative;
+  max-width: 300px;
+  width: 80%;
+  animation: popIn 0.5s ease;
+}
+
+.qr-content h2 {
+  color: #8b4513;
+  margin-bottom: 1rem;
+}
+
+.qr-image {
+  margin: 1rem auto;
+  display: block;
+  width: 200px;
+  height: 200px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+@keyframes popIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+.menu-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.menu-card:hover img {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.menu-card {
+  animation: fadeInCard 0.8s ease forwards;
+}
+
+@keyframes fadeInCard {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
